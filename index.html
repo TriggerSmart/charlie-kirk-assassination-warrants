@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -55,6 +54,8 @@
     ul.check label { display:flex; gap:.5rem; align-items:flex-start; cursor:pointer; }
     footer { margin-top:1.6rem; font-size:.78rem; color:var(--muted); }
     .idx a { display:block; padding:.28rem 0; }
+    .embed { position:relative; width:100%; height:0; padding-bottom:68%; margin:.65rem 0 0; border-radius:14px; overflow:hidden; border:1px solid var(--line); background:#dce3e8; }
+    .embed iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   </style>
 </head>
 <body>
@@ -95,6 +96,15 @@
           <a class="btn teal" href="https://earth.google.com/earth/d/18FnMC4WHVhZEW5Xph8URjchtF9BZf-Yt?usp=sharing" target="_blank" rel="noopener">Google Earth Map</a>
           <a class="btn alt" href="https://andreaburkhart.substack.com/p/tyler-robinson-search-warrant-affidavits" target="_blank" rel="noopener">Warrant PDF Archive</a>
         </div>
+        <div class="embed">
+          <iframe
+            title="Warrant search areas — Google My Map"
+            src="https://www.google.com/maps/d/embed?mid=1AUI-eiiXlJUrY2STGqvgt6PyAmr9rbw&amp;ehbc=1E3A4C&amp;ll=40.278411,-111.713039&amp;z=16"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <p class="tiny">Interactive My Map. Drag, pinch-zoom, tap a shape. Opens on the Losee pin (40.278411, −111.713039). If the frame is blank, use the Google Map button above.</p>
       </div>
     </section>
 
@@ -373,4 +383,3 @@
   </div>
 </body>
 </html>
-```
