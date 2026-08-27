@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Early search warrants — audience companion</title>
+  <meta name="theme-color" content="#1E3A4C" />
+  <style>
+    :root {
+      --navy:#1E3A4C; --navy2:#102734; --ink:#1A1916; --muted:#5B5348;
+      --paper:#F3EEE4; --card:#FFFcf7; --line:#D4CBBC; --amber:#B45309; --teal:#0F766E;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+    a { color:var(--teal); }
+    header { background:linear-gradient(165deg,var(--navy),var(--navy2)); color:#fff; padding:1.45rem 1rem 1.2rem; }
+    .wrap { max-width:900px; margin:0 auto; padding:0 1rem 4.5rem; }
+    header .wrap { padding-bottom:0; }
+    .kicker { letter-spacing:.14em; font-size:.68rem; color:#C9B8A0; text-transform:uppercase; }
+    h1 { margin:.35rem 0 .4rem; font-size:clamp(1.4rem,4.6vw,2.15rem); line-height:1.12; }
+    header p { margin:0; color:#E7C8A0; max-width:40rem; }
+    nav.jump { position:sticky; top:0; z-index:30; background:rgba(243,238,228,.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+    nav.jump .row { display:flex; gap:.4rem; overflow-x:auto; padding:.55rem 1rem; max-width:900px; margin:0 auto; }
+    nav.jump a { flex:0 0 auto; text-decoration:none; font-size:.74rem; font-weight:700; color:var(--navy); background:#fff; border:1px solid var(--line); border-radius:999px; padding:.34rem .7rem; }
+    section { padding-top:1.45rem; }
+    h2 { margin:0 0 .45rem; font-size:1.2rem; color:var(--navy); }
+    h3 { margin:.2rem 0 .35rem; font-size:1.02rem; color:var(--navy); }
+    .when { font-size:.72rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--amber); }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:1rem 1.05rem; margin:.65rem 0; }
+    .pair { display:grid; gap:.65rem; }
+    @media(min-width:760px){ .pair.two{ grid-template-columns:1fr 1fr; } }
+    .sum { margin:.2rem 0 .7rem; }
+    .btns { display:flex; flex-wrap:wrap; gap:.4rem; }
+    .btn { display:inline-block; text-decoration:none; font-weight:750; font-size:.82rem; padding:.5rem .74rem; border-radius:10px; background:var(--navy); color:#fff; }
+    .btn.alt { background:#fff; color:var(--navy); border:1px solid var(--line); }
+    .btn.amber { background:var(--amber); }
+    .btn.teal { background:var(--teal); }
+    .tiny { font-size:.78rem; color:var(--muted); margin:.45rem 0 0; }
+    figure { margin:.75rem 0 .2rem; }
+    figure img { width:100%; height:auto; display:block; border-radius:14px; border:1px solid var(--line); background:#111; }
+    figcaption { font-size:.8rem; color:var(--muted); margin-top:.35rem; }
+    details.q { margin:.55rem 0 0; background:#fff; border:1px solid var(--line); border-left:4px solid var(--amber); border-radius:0 12px 12px 0; }
+    details.q > summary { cursor:pointer; padding:.7rem .85rem; font-weight:750; font-size:.9rem; color:var(--navy); list-style:none; display:flex; justify-content:space-between; gap:.5rem; }
+    details.q > summary::-webkit-details-marker { display:none; }
+    details.q > summary::after { content:"+"; color:var(--amber); }
+    details.q[open] > summary::after { content:"–"; }
+    details.q .body { padding:0 .85rem .85rem; font-size:.95rem; color:#3F3A32; }
+    details.q .body p { margin:0 0 .5rem; }
+    cite { display:block; font-style:normal; font-size:.75rem; font-weight:750; color:var(--teal); }
+    .warn { background:#FFF7ED; border:1px solid #F3D2A8; border-radius:12px; padding:.85rem 1rem; font-size:.9rem; }
+    ul.check { list-style:none; padding:0; margin:.2rem 0 0; }
+    ul.check li { margin:.4rem 0; }
+    ul.check label { display:flex; gap:.5rem; align-items:flex-start; cursor:pointer; }
+    footer { margin-top:1.6rem; font-size:.78rem; color:var(--muted); }
+    .idx a { display:block; padding:.28rem 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="kicker">Audience companion · public affidavits</div>
+      <h1>What the first warrants asked for</h1>
+      <p>Timeline, maps, and highlighted PDFs for the early Charlie Kirk / Tyler Robinson search-warrant set. Alleged. Not a verdict.</p>
+    </div>
+  </header>
+
+  <nav class="jump">
+    <div class="row">
+      <a href="#tools">Two tools</a>
+      <a href="#mon">Mon 8</a>
+      <a href="#wed">Wed 10</a>
+      <a href="#hosp">Hospitals</a>
+      <a href="#thu">Thu 11</a>
+      <a href="#house">Houses</a>
+      <a href="#devices">Devices</a>
+      <a href="#zinn">Zinn</a>
+      <a href="#maps">Maps</a>
+      <a href="#index">All PDFs</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <section>
+      <div class="warn">
+        These pages are search-warrant affidavits and returns, not findings of guilt.
+        Google’s public return stored no device list. The carrier dump return names three companies, not the phones inside the circle.
+        A 1,900-foot radius is a neighborhood. It is not a rooftop-only box.
+      </div>
+    </section>
+
+    <section id="tools">
+      <h2>The two location tools</h2>
+      <div class="pair two">
+        <div class="card">
+          <div class="when">Tool A · tight box</div>
+          <h3>Google geofence — 3212601</h3>
+          <p class="sum">Asks Google which accounts reported Location History <em>inside drawn shapes</em> on <strong>September 10 only</strong>. Roof-scale if the data exists. Only phones feeding Google Timeline.</p>
+          <p class="sum"><strong>Public return:</strong> “No data was stored by Google LLC.”</p>
+          <div class="btns">
+            <a class="btn amber" href="burkhart-warrants-highlighted/3212601_Google-geofence_HIGHLIGHTED.pdf">Highlighted PDF</a>
+            <a class="btn alt" href="https://andreaburkhart.substack.com/api/v1/file/adcaff1e-7209-4d20-99b0-70008c13a471.pdf" target="_blank" rel="noopener">Web PDF</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="when">Tool B · fat circle</div>
+          <h3>Carrier tower dump — 3212941</h3>
+          <p class="sum">Asks T-Mobile, AT&amp;T, and Verizon which phones used towers near listed pins, inside <strong>1,900 feet</strong>. Neighborhood-scale. Includes Wednesday pins <em>and</em> Monday night Location #4.</p>
+          <p class="sum"><strong>Public return:</strong> “Tower Dump data from all three carriers.” No names printed.</p>
+          <div class="btns">
+            <a class="btn teal" href="burkhart-warrants-highlighted/3212941_carrier-tower-dump_HIGHLIGHTED.pdf">Highlighted PDF</a>
+            <a class="btn alt" href="https://andreaburkhart.substack.com/api/v1/file/3cdc4b19-f5b4-4eec-856d-c08d91168a48.pdf" target="_blank" rel="noopener">Web PDF</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mon">
+      <div class="when">Monday, September 8, 2025 · 8:10–8:25 p.m. MDT</div>
+      <h2>Location #4 — same Losee pin, two days early</h2>
+      <div class="card">
+        <p class="sum">Investigators later asked the carriers for every phone that used towers near the Losee Building during a fifteen-minute window Monday night. The pin is identical to Wednesday Location #2. This window is <strong>not</strong> in the Google warrant.</p>
+        <p class="sum"><strong>What the public papers do not say:</strong> which devices were returned, or that a named phone was on the roof.</p>
+        <div class="btns">
+          <a class="btn teal" href="burkhart-warrants-highlighted/3212941_carrier-tower-dump_HIGHLIGHTED.pdf">3212941 highlighted · p.3</a>
+          <a class="btn alt" href="https://www.google.com/maps?q=40.278411,-111.713039" target="_blank" rel="noopener">Losee pin on Maps</a>
+          <a class="btn alt" href="warrant-maps-final/UVU-warrant-areas-3D.kmz">Earth KMZ</a>
+        </div>
+        <details class="q">
+          <summary>Quote · 3212941 p.3</summary>
+          <div class="body">
+            <p>Location #4: A distance of 1900 ft radius around, Latitude: 40°16'42.28"N, Longitude: 111°42'46.94"W for the time period of 9/8/2025 20:10-20:25 Hours MDT. The area is further described as the immediate area related to the area of UVU Losee Building, Orem Utah 84058.</p>
+            <cite>Warrant 3212941 · affidavit, toolbar p. 3</cite>
+          </div>
+        </details>
+      </div>
+      <figure>
+        <img src="warrant-maps-final/losee-roof-box-vs-1900ft-circle.png" alt="Losee roof box versus dump pin" />
+        <figcaption>Red lid is the Google roof box (Sept 10). Pink pin is the dump coordinate used Wednesday and Monday night.</figcaption>
+      </figure>
+    </section>
+
+    <section id="wed">
+      <div class="when">Wednesday, September 10, 2025 · about 12:23 p.m.</div>
+      <h2>The shot and the Google boxes</h2>
+      <div class="card">
+        <p class="sum">Kirk is speaking in the UVU courtyard west of Losee. A shot is heard about 12:23 p.m. Google is later asked for five shapes on this day only: campus approach, the Losee <em>roof</em>, the path off campus, and two boxes farther north on 800 S.</p>
+        <div class="btns">
+          <a class="btn amber" href="burkhart-warrants-highlighted/3212601_Google-geofence_HIGHLIGHTED.pdf">3212601 highlighted · p.2–3, 5, 15</a>
+          <a class="btn alt" href="https://www.google.com/maps?q=40.278411,-111.713039" target="_blank" rel="noopener">Campus pin</a>
+        </div>
+        <details class="q">
+          <summary>Quote · shot narrative · 3212601 p.5</summary>
+          <div class="body">
+            <p>On September 10, 2025, Charles James Kirk was at the Utah Valley University campus in Orem, Utah, for a political event. … While speaking into the microphone, a loud gunshot was heard at approximately 12:23 hours, and Charles appeared to have been hit in the neck. … Charles was transported to the Timpanogos Regional Hospital in Orem. Charles was pronounced deceased at the hospital.</p>
+            <cite>Warrant 3212601 · affidavit, toolbar p. 5</cite>
+          </div>
+        </details>
+        <details class="q">
+          <summary>Quote · five searches · 3212601 p.2–3</summary>
+          <div class="body">
+            <p>Search 1 · 11:45–12:00 · ~878 S 800 W.</p>
+            <p>Search 2 · 12:15–12:30 · “the roof of the Losee Center Building.”</p>
+            <p>Search 3 · 12:15–12:35 · path / Lot K / College Drive.</p>
+            <p>Search 4 · 12:24–12:40 · area around 725 W 800 S.</p>
+            <p>Search 5 · 12:24–12:40 · area around 600 W 800 S.</p>
+            <cite>Warrant 3212601 · affidavit, toolbar p. 2–3</cite>
+          </div>
+        </details>
+      </div>
+      <figure>
+        <img src="warrant-maps-final/3212601-google-geofence-polygons.png" alt="Google geofence boxes on UVU" />
+        <figcaption>3212601 polygons on campus streets. All windows are September 10.</figcaption>
+      </figure>
+    </section>
+
+    <section id="hosp">
+      <div class="when">Wednesday afternoon, September 10</div>
+      <h2>Hospitals</h2>
+      <div class="card">
+        <p class="sum"><strong>3212261 Timpanogos (Orem).</strong> Body and belongings of Charlie Kirk. The affidavit describes a microphone in the scene. The return is photographs of the body and what arrived with him. It does not name a Rode as property taken.</p>
+        <div class="btns">
+          <a class="btn" href="burkhart-warrants-highlighted/3212261_Timpanogos-body-effects_HIGHLIGHTED.pdf">3212261 highlighted · p.3, 6</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=750+W+800+N+Orem+UT+84057" target="_blank" rel="noopener">Timpanogos map</a>
+        </div>
+        <details class="q">
+          <summary>Quote · 3212261 return p.6</summary>
+          <div class="body">
+            <p>Photographs of the body of Charles Kirk and any belongings on his person or that he arrived with at the hospital.</p>
+            <cite>Warrant 3212261 · return, toolbar p. 6</cite>
+          </div>
+        </details>
+      </div>
+      <div class="card">
+        <p class="sum"><strong>3212321 Utah Valley Hospital (Provo).</strong> Cameras covering anyone arriving, searching, or leaving. Return: “Surveillance footage.”</p>
+        <div class="btns">
+          <a class="btn" href="burkhart-warrants-highlighted/3212321_UVH-hospital-cameras_HIGHLIGHTED.pdf">3212321 highlighted · p.1, 6</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=1034+N+500+W+Provo+UT+84604" target="_blank" rel="noopener">UVH map</a>
+        </div>
+      </div>
+      <figure>
+        <img src="warrant-maps-final/orem-provo-hospital-and-campus.png" alt="Hospitals and Losee circle" />
+        <figcaption>Losee dump circle with both hospital pins.</figcaption>
+      </figure>
+    </section>
+
+    <section id="thu">
+      <div class="when">Thursday, September 11</div>
+      <h2>The papers land — then the surrender</h2>
+      <div class="card">
+        <p class="sum">Google and the three carriers are signed this day. Location #2 is the Losee pin for 12:10–12:40 Wednesday. Location #4 is the same pin for Monday 20:10–20:25. That night, the affidavit says Robinson arrives at the Washington County Sheriff’s Office with his parents at about 10:26 p.m., not in the rooftop clothing.</p>
+        <div class="btns">
+          <a class="btn amber" href="burkhart-warrants-highlighted/3212601_Google-geofence_HIGHLIGHTED.pdf">3212601 return p.15</a>
+          <a class="btn teal" href="burkhart-warrants-highlighted/3212941_carrier-tower-dump_HIGHLIGHTED.pdf">3212941 return p.14</a>
+          <a class="btn" href="burkhart-warrants-highlighted/3213511_Cimarron-parents-house_HIGHLIGHTED.pdf">3213511 p.5</a>
+        </div>
+        <details class="q">
+          <summary>Quote · two returns</summary>
+          <div class="body">
+            <p>No data was stored by Google LLC.</p>
+            <cite>3212601 · return, toolbar p. 15</cite>
+            <p>Tower Dump data from all three carriers.</p>
+            <cite>3212941 · return, toolbar p. 14</cite>
+          </div>
+        </details>
+        <details class="q">
+          <summary>Quote · surrender · 3213511 p.5</summary>
+          <div class="body">
+            <p>Tyler Robinson’s parents worked with law enforcement to arrange a way for Tyler Robinson to turn himself in without a confrontation with law enforcement. Mike Mitchell coordinated with law enforcement to have Tyler Robinson meet with law enforcement at the Washington County Sheriff’s Office. Tyler Robinson arrived … at approximately 2226 hours. Tyler Robinson was not wearing clothing consistent with the clothing observed on surveillance cameras during and around the time of the incident at UVU. … a dark colored hat, a maroon-colored T-shirt, jeans, and white/gray colored Converse style shoes.</p>
+            <cite>Warrant 3213511 · affidavit, toolbar p. 5</cite>
+          </div>
+        </details>
+      </div>
+      <figure>
+        <img src="warrant-maps-final/3212941-tower-dump-1900ft.png" alt="1900 foot dump circles" />
+        <figcaption>3212941 — 1,900-foot circles. Neighborhood scale.</figcaption>
+      </figure>
+      <figure>
+        <img src="warrant-maps-final/uvu-all-search-areas-overlay.png" alt="Boxes inside dump circles" />
+        <figcaption>Google boxes sit inside the dump circles.</figcaption>
+      </figure>
+    </section>
+
+    <section id="house">
+      <div class="when">Friday, September 12</div>
+      <h2>Cimarron house and St. George condo</h2>
+      <div class="card">
+        <p class="sum"><strong>3213511 · 894 Cimarron Dr, Washington.</strong> Texts about a wooden box and an old room. Matthew Robinson’s account of a concealed Smith &amp; Wesson M&amp;P .45 pulled during a hug, left on a chair in the gun room. Rifle described as a grandpa gift stored until January 2025. Reloading equipment and an engraving note. Return lists the M&amp;P and .30-06 brass.</p>
+        <div class="btns">
+          <a class="btn" href="burkhart-warrants-highlighted/3213511_Cimarron-parents-house_HIGHLIGHTED.pdf">3213511 highlighted · p.6–7, 10</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=894+Cimarron+Drive+Washington+UT+84780" target="_blank" rel="noopener">House map</a>
+        </div>
+        <details class="q">
+          <summary>Quote · hug / M&amp;P · 3213511 p.6</summary>
+          <div class="body">
+            <p>Robinson had admitted to his parents that he had a pistol concealed on his person but was not willing to give it to Matthew. Matthew told agents that when Robinson was giving his mother a hug, he observed the concealed firearm and quickly pulled it away from Robinson’s person. That firearm is reported by Matthew to be a Smith &amp; Wesson M&amp;P, 45 caliber handgun in a concealed carry holster. Matthew left the firearm on a chair in his “gun room.”</p>
+            <cite>Warrant 3213511 · affidavit, toolbar p. 6</cite>
+          </div>
+        </details>
+      </div>
+      <div class="card">
+        <p class="sum"><strong>3213481 · 3419 S River Road Unit 73, St. George.</strong> Alleged texts including “I am, I’m sorry” and “crazy old dude.” Affidavit describes a letter under a keyboard. Return includes etched “test shot” brass, a Dremel, a backpack, and a phone with a Raspberry Pi.</p>
+        <div class="btns">
+          <a class="btn" href="burkhart-warrants-highlighted/3213481_St-George-condo_HIGHLIGHTED.pdf">3213481 highlighted · p.5, 8</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=3419+S+River+Road+St+George+UT+84790" target="_blank" rel="noopener">Condo map</a>
+        </div>
+        <details class="q">
+          <summary>Quote · messages · 3213481 p.5</summary>
+          <div class="body">
+            <p>First message (Tyler): “I am still ok my love, but am stuck in orem for a little while longer yet”. … Fourth message (Tyler): “I am, I’m sorry”. … Sixth message (Tyler): “no, they grabbed some crazy old dude, then interrogated someone in similar clothing”. Seventh message (Tyler): “I had planned to grab my rifle from my drop point shortly after, but most of that side of town got locked down.”</p>
+            <cite>Warrant 3213481 · affidavit, toolbar p. 5</cite>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="devices">
+      <h2>Phones, car, Discord, accounts</h2>
+      <div class="card">
+        <p class="sum">Separate warrants cover the iPhone 14, iPhone 13, Discord servers, the Dodge Challenger and its infotainment, Verizon numbers, Google accounts, Apple iCloud, a dash camera, and home fiber. These papers ask for contents and location history. They are not the Monday-night dump list.</p>
+        <div class="btns">
+          <a class="btn alt" href="burkhart-warrants-highlighted/3213621_iPhone-14_HIGHLIGHTED.pdf">3213621 iPhone 14</a>
+          <a class="btn alt" href="burkhart-warrants-highlighted/3213811_iPhone-13-contents_HIGHLIGHTED.pdf">3213811 iPhone 13</a>
+          <a class="btn alt" href="burkhart-warrants-highlighted/3214311_Discord-servers_HIGHLIGHTED.pdf">3214311 Discord</a>
+          <a class="btn alt" href="burkhart-warrants-highlighted/3213501_Dodge-Challenger-T44CE_HIGHLIGHTED.pdf">3213501 Challenger</a>
+          <a class="btn alt" href="burkhart-warrants-highlighted/3214771_Challenger-infotainment-T455CE_HIGHLIGHTED.pdf">3214771 infotainment</a>
+          <a class="btn alt" href="burkhart-warrants-highlighted/3214411_Verizon-435-922-8263-location_HIGHLIGHTED.pdf">3214411 Verizon</a>
+          <a class="btn alt" href="burkhart-warrants-highlighted/3215261_Google-accounts_HIGHLIGHTED.pdf">3215261 Google accounts</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="zinn">
+      <div class="when">Wednesday on campus · warrant Monday, September 15</div>
+      <h2>George Zinn — a separate track</h2>
+      <div class="card">
+        <p class="sum">A 71-year-old approaches officers after the shot. The affidavit quotes him saying he shot Kirk, then later that he was not the shooter and that drawing officers was “my plan to help him get away.” No firearm is found on him. Keep this off the Monday dump and off the family-house search. Same case file. Different paper.</p>
+        <div class="btns">
+          <a class="btn" href="burkhart-warrants-highlighted/3215171_George-Zinn-phone_HIGHLIGHTED.pdf">3215171 highlighted · p.18, 24</a>
+        </div>
+        <details class="q">
+          <summary>Quote · 3215171 p.18</summary>
+          <div class="body">
+            <p>A 71 year-old male named George Zinn approached UVU police officers stating "I shot him shoot me." … a search incident to arrest showed that he did not have a firearm on his person. … George responded by saying "Well good, that was my plan to help him get away." … In this interview George admitted that he was not the shooter.</p>
+            <cite>Warrant 3215171 · affidavit, toolbar p. 18 · spelling as printed</cite>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="maps">
+      <h2>Maps</h2>
+      <div class="card">
+        <p class="sum">Street maps first. Earth second if you want tilt. Cylinder height in the KMZ is display-only. The warrant is 1,900 feet sideways.</p>
+        <div class="btns">
+          <a class="btn amber" href="https://www.google.com/maps?q=40.278411,-111.713039" target="_blank" rel="noopener">Losee · 40.278411, -111.713039</a>
+          <a class="btn alt" href="warrant-maps-final/warrant-search-areas.kml">2D KML (My Maps)</a>
+          <a class="btn alt" href="warrant-maps-final/UVU-warrant-areas-3D.kmz">3D KMZ (Earth)</a>
+          <a class="btn alt" href="https://earth.google.com/web/" target="_blank" rel="noopener">Open Google Earth</a>
+        </div>
+      </div>
+      <figure>
+        <img src="warrant-maps-final/warrant-map-legend.png" alt="Map legend" />
+        <figcaption>Color key for the overlay maps.</figcaption>
+      </figure>
+    </section>
+
+    <section id="index">
+      <h2>All highlighted PDFs</h2>
+      <div class="card idx">
+        <p class="tiny">Local file first (works if this page sits next to the <code>burkhart-warrants-highlighted</code> folder). Web copy is the Burkhart original.</p>
+        <a href="burkhart-warrants-highlighted/3212261_Timpanogos-body-effects_HIGHLIGHTED.pdf">3212261 · Timpanogos body / effects</a>
+        <a href="burkhart-warrants-highlighted/3212321_UVH-hospital-cameras_HIGHLIGHTED.pdf">3212321 · UVH cameras</a>
+        <a href="burkhart-warrants-highlighted/3212601_Google-geofence_HIGHLIGHTED.pdf">3212601 · Google geofence</a>
+        <a href="burkhart-warrants-highlighted/3212881_Omar-Najera-device_HIGHLIGHTED.pdf">3212881 · Omar Najera device</a>
+        <a href="burkhart-warrants-highlighted/3212941_carrier-tower-dump_HIGHLIGHTED.pdf">3212941 · carrier tower dump</a>
+        <a href="burkhart-warrants-highlighted/3213451_person-of-Tyler-Robinson_HIGHLIGHTED.pdf">3213451 · person of Tyler Robinson</a>
+        <a href="burkhart-warrants-highlighted/3213481_St-George-condo_HIGHLIGHTED.pdf">3213481 · St. George condo</a>
+        <a href="burkhart-warrants-highlighted/3213501_Dodge-Challenger-T44CE_HIGHLIGHTED.pdf">3213501 · Dodge Challenger</a>
+        <a href="burkhart-warrants-highlighted/3213511_Cimarron-parents-house_HIGHLIGHTED.pdf">3213511 · Cimarron parents’ house</a>
+        <a href="burkhart-warrants-highlighted/3213621_iPhone-14_HIGHLIGHTED.pdf">3213621 · iPhone 14</a>
+        <a href="burkhart-warrants-highlighted/3213811_iPhone-13-contents_HIGHLIGHTED.pdf">3213811 · iPhone 13 contents</a>
+        <a href="burkhart-warrants-highlighted/3214291_iPhone-13-device_HIGHLIGHTED.pdf">3214291 · iPhone 13 device</a>
+        <a href="burkhart-warrants-highlighted/3214311_Discord-servers_HIGHLIGHTED.pdf">3214311 · Discord</a>
+        <a href="burkhart-warrants-highlighted/3214341_Verizon-435-632-2471-account_HIGHLIGHTED.pdf">3214341 · Verizon 435-632-2471 account</a>
+        <a href="burkhart-warrants-highlighted/3214411_Verizon-435-922-8263-location_HIGHLIGHTED.pdf">3214411 · Verizon 435-922-8263 location</a>
+        <a href="burkhart-warrants-highlighted/3214731_Verizon-435-632-2471-location_HIGHLIGHTED.pdf">3214731 · Verizon 435-632-2471 location</a>
+        <a href="burkhart-warrants-highlighted/3214751_St-George-digital-devices_HIGHLIGHTED.pdf">3214751 · St. George digital devices</a>
+        <a href="burkhart-warrants-highlighted/3214771_Challenger-infotainment-T455CE_HIGHLIGHTED.pdf">3214771 · Challenger infotainment</a>
+        <a href="burkhart-warrants-highlighted/3215171_George-Zinn-phone_HIGHLIGHTED.pdf">3215171 · George Zinn</a>
+        <a href="burkhart-warrants-highlighted/3215261_Google-accounts_HIGHLIGHTED.pdf">3215261 · Google accounts</a>
+        <a href="burkhart-warrants-highlighted/3215391_VANTRUE-dash-camera_HIGHLIGHTED.pdf">3215391 · VANTRUE dash camera</a>
+        <a href="burkhart-warrants-highlighted/3216271_Lumen-Quantum-Fiber_HIGHLIGHTED.pdf">3216271 · Lumen / Quantum Fiber</a>
+        <a href="burkhart-warrants-highlighted/3217031_Apple-iCloud-cratfin247_HIGHLIGHTED.pdf">3217031 · Apple iCloud cratfin247</a>
+        <a href="burkhart-warrants-highlighted/3217131_Apple-iCloud-Twiggs_HIGHLIGHTED.pdf">3217131 · Apple iCloud Twiggs</a>
+        <p class="tiny"><a href="https://andreaburkhart.substack.com/p/tyler-robinson-search-warrant-affidavits" target="_blank" rel="noopener">Burkhart warrant index</a></p>
+      </div>
+    </section>
+
+    <footer>
+      Public Andrea Burkhart compilation. Maps drawn from 3212601 and 3212941 coordinates.
+      Language is alleged. This page is a reading aid for the livestream, not a charging document.
+    </footer>
+  </div>
+</body>
+</html>

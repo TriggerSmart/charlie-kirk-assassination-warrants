@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+<Document>
+  <name>UVU warrant areas — 3D (Google Earth)</name>
+  <description><![CDATA[Public warrant geometry only. Extruded HEIGHT is a display choice so the shapes read in 3D — the affidavits give lateral extent (boxes / 1,900 ft), not a building height. Alleged. Not a finding of guilt. Google 3212601 return: No data was stored. Carrier 3212941 return: dump data, no public phone list.<br/><br/>
+Open in Google Earth Pro or earth.google.com → Project → Import KML/KMZ.<br/>
+Tilt the view. Red lid = Google roof box (Sept 10). Tall tube = 1,900 ft carrier dump (Sept 10 Loc #2 and Sept 8 Loc #4, same pin).]]></description>
+  <LookAt>
+    <longitude>-111.713039</longitude>
+    <latitude>40.278411</latitude>
+    <altitude>0</altitude>
+    <heading>15</heading>
+    <tilt>58</tilt>
+    <range>2400</range>
+    <altitudeMode>relativeToGround</altitudeMode>
+  </LookAt>
+<Folder><name>3212601 Google geofence boxes — Sept 10 only (3D lids)</name><description>Tight polygons from warrant 3212601 pp.2–3. Extruded 28 m for camera. Return p.15 stored no data.</description>
+    <Placemark>
+      <name>3212601 S1 campus approach 11:45–12:00</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Warrant 3212601. S1 campus approach 11:45–12:00. September 10, 2025 only. Google Location History geofence. Display height 28 m (not in the warrant). Return: No data was stored by Google LLC.]]></description>
+      <Style>
+        <LineStyle><color>ff1f77b4</color><width>2</width></LineStyle>
+        <PolyStyle><color>991f77b4</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71533900,40.27987500,28 -111.71308100,40.27986700,28 -111.71423500,40.28161800,28 -111.71534900,40.28101400,28 -111.71533900,40.27987500,28
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3212601 S2 Losee ROOF 12:15–12:30</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Warrant 3212601. S2 Losee ROOF 12:15–12:30. September 10, 2025 only. Google Location History geofence. Display height 28 m (not in the warrant). Return: No data was stored by Google LLC.]]></description>
+      <Style>
+        <LineStyle><color>ff0000cc</color><width>2</width></LineStyle>
+        <PolyStyle><color>cc2222ee</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71280700,40.27789100,28 -111.71178700,40.27836300,28 -111.71252900,40.27903300,28 -111.71341800,40.27875900,28 -111.71280700,40.27789100,28
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3212601 S3 Lot K / flight path 12:15–12:35</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Warrant 3212601. S3 Lot K / flight path 12:15–12:35. September 10, 2025 only. Google Location History geofence. Display height 28 m (not in the warrant). Return: No data was stored by Google LLC.]]></description>
+      <Style>
+        <LineStyle><color>ff2ca02c</color><width>2</width></LineStyle>
+        <PolyStyle><color>992ca02c</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71209200,40.27901900,28 -111.71125600,40.27955800,28 -111.71171000,40.28067900,28 -111.71245100,40.28057400,28 -111.71317800,40.28000200,28 -111.71209200,40.27901900,28
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3212601 S4 ~725 W 800 S 12:24–12:40</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Warrant 3212601. S4 ~725 W 800 S 12:24–12:40. September 10, 2025 only. Google Location History geofence. Display height 28 m (not in the warrant). Return: No data was stored by Google LLC.]]></description>
+      <Style>
+        <LineStyle><color>ff0e7fff</color><width>2</width></LineStyle>
+        <PolyStyle><color>990e7fff</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71332000,40.28191800,28 -111.71131700,40.28182100,28 -111.71126500,40.28280800,28 -111.71331300,40.28286400,28 -111.71332000,40.28191800,28
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>3212601 S5 ~600 W 800 S 12:24–12:40</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Warrant 3212601. S5 ~600 W 800 S 12:24–12:40. September 10, 2025 only. Google Location History geofence. Display height 28 m (not in the warrant). Return: No data was stored by Google LLC.]]></description>
+      <Style>
+        <LineStyle><color>ffbd6794</color><width>2</width></LineStyle>
+        <PolyStyle><color>99bd6794</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71026400,40.28185000,28 -111.70774000,40.28191800,28 -111.70772800,40.28271900,28 -111.71024800,40.28275500,28 -111.71026400,40.28185000,28
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark></Folder><Folder><name>3212941 carrier dump — 1,900 ft cylinders</name><description>Radius 1,900 ft (579 m) from warrant 3212941 p.3. Cylinder height 140 m is display-only.</description>
+    <Placemark>
+      <name>Loc #2 + #4 SAME Losee pin — 1,900 ft</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Same coordinates for Location #2 (9/10 12:10–12:40) and Location #4 (9/8 20:10–20:25 MDT). 40°16'42.28"N, 111°42'46.94"W. Warrant 3212941 pp.2–3. T-Mobile / AT&T / Verizon. A hit is neighborhood-scale, not roof-only. Return p.14: dump data, no names.]]></description>
+      <Style>
+        <LineStyle><color>ff22bdbc</color><width>2</width></LineStyle>
+        <PolyStyle><color>6622ddcc</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71303889,40.28361343,140 -111.71244453,40.28359364,140 -111.71185469,40.28353439,140 -111.71127386,40.28343616,140 -111.71070647,40.28329967,140 -111.71015684,40.28312598,140 -111.70962914,40.28291641,140 -111.70912740,40.28267254,140 -111.70865544,40.28239624,140 -111.70821684,40.28208961,140 -111.70781495,40.28175498,140 -111.70745282,40.28139491,140 -111.70713320,40.28101212,140 -111.70685854,40.28060954,140 -111.70663092,40.28019023,140 -111.70645208,40.27975738,140 -111.70632336,40.27931429,140 -111.70624576,40.27886432,140 -111.70621985,40.27841091,140 -111.70624585,40.27795750,140 -111.70632354,40.27750754,140 -111.70645234,40.27706446,140 -111.70663126,40.27663163,140 -111.70685895,40.27621235,140 -111.70713366,40.27580980,140 -111.70745331,40.27542705,140 -111.70781546,40.27506700,140 -111.70821737,40.27473241,140 -111.70865596,40.27442582,140 -111.70912790,40.27414955,140 -111.70962960,40.27390572,140 -111.71015724,40.27369617,140 -111.71070681,40.27352250,140 -111.71127412,40.27338604,140 -111.71185487,40.27328782,140 -111.71244462,40.27322858,140 -111.71303889,40.27320879,140 -111.71363316,40.27322858,140 -111.71422291,40.27328782,140 -111.71480365,40.27338604,140 -111.71537097,40.27352250,140 -111.71592054,40.27369617,140 -111.71644818,40.27390572,140 -111.71694988,40.27414955,140 -111.71742182,40.27442582,140 -111.71786041,40.27473241,140 -111.71826231,40.27506700,140 -111.71862447,40.27542705,140 -111.71894412,40.27580980,140 -111.71921883,40.27621235,140 -111.71944652,40.27663163,140 -111.71962544,40.27706446,140 -111.71975424,40.27750754,140 -111.71983193,40.27795750,140 -111.71985792,40.27841091,140 -111.71983202,40.27886432,140 -111.71975442,40.27931429,140 -111.71962570,40.27975738,140 -111.71944685,40.28019023,140 -111.71921923,40.28060954,140 -111.71894457,40.28101212,140 -111.71862496,40.28139491,140 -111.71826283,40.28175498,140 -111.71786094,40.28208961,140 -111.71742234,40.28239624,140 -111.71695037,40.28267254,140 -111.71644863,40.28291641,140 -111.71592094,40.28312598,140 -111.71537130,40.28329967,140 -111.71480392,40.28343616,140 -111.71422309,40.28353439,140 -111.71363325,40.28359364,140 -111.71303889,40.28361343,140
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Loc #1 — 746 W 800 S — 1,900 ft (9/10 11:40–12:55)</name>
+      <visibility>0</visibility>
+      <description><![CDATA[3212941 Location #1. 40.282836, -111.713039. 1,900 ft. Sept 10.]]></description>
+      <Style>
+        <LineStyle><color>ffcfbe17</color><width>2</width></LineStyle>
+        <PolyStyle><color>55cfbe17</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71303889,40.28803843,140 -111.71244449,40.28801864,140 -111.71185461,40.28795939,140 -111.71127375,40.28786116,140 -111.71070632,40.28772467,140 -111.71015665,40.28755098,140 -111.70962892,40.28734141,140 -111.70912715,40.28709754,140 -111.70865515,40.28682124,140 -111.70821653,40.28651461,140 -111.70781460,40.28617998,140 -111.70745245,40.28581991,140 -111.70713282,40.28543712,140 -111.70685814,40.28503454,140 -111.70663050,40.28461523,140 -111.70645164,40.28418238,140 -111.70632292,40.28373929,140 -111.70624531,40.28328932,140 -111.70621941,40.28283591,140 -111.70624540,40.28238250,140 -111.70632310,40.28193254,140 -111.70645191,40.28148946,140 -111.70663084,40.28105663,140 -111.70685854,40.28063735,140 -111.70713327,40.28023480,140 -111.70745294,40.27985205,140 -111.70781512,40.27949200,140 -111.70821705,40.27915741,140 -111.70865567,40.27885082,140 -111.70912764,40.27857455,140 -111.70962938,40.27833072,140 -111.71015705,40.27812117,140 -111.71070666,40.27794750,140 -111.71127401,40.27781104,140 -111.71185479,40.27771282,140 -111.71244458,40.27765358,140 -111.71303889,40.27763379,140 -111.71363320,40.27765358,140 -111.71422299,40.27771282,140 -111.71480377,40.27781104,140 -111.71537112,40.27794750,140 -111.71592073,40.27812117,140 -111.71644840,40.27833072,140 -111.71695014,40.27857455,140 -111.71742211,40.27885082,140 -111.71786073,40.27915741,140 -111.71826266,40.27949200,140 -111.71862483,40.27985205,140 -111.71894451,40.28023480,140 -111.71921924,40.28063735,140 -111.71944694,40.28105663,140 -111.71962587,40.28148946,140 -111.71975468,40.28193254,140 -111.71983237,40.28238250,140 -111.71985837,40.28283591,140 -111.71983247,40.28328932,140 -111.71975486,40.28373929,140 -111.71962613,40.28418238,140 -111.71944727,40.28461523,140 -111.71921964,40.28503454,140 -111.71894496,40.28543712,140 -111.71862533,40.28581991,140 -111.71826317,40.28617998,140 -111.71786125,40.28651461,140 -111.71742263,40.28682124,140 -111.71695063,40.28709754,140 -111.71644886,40.28734141,140 -111.71592113,40.28755098,140 -111.71537146,40.28772467,140 -111.71480403,40.28786116,140 -111.71422317,40.28795939,140 -111.71363329,40.28801864,140 -111.71303889,40.28803843,140
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Loc #3 — 562 W 800 S — 1,900 ft (9/10 12:20–12:55)</name>
+      <visibility>0</visibility>
+      <description><![CDATA[3212941 Location #3. 40.282664, -111.708850. 1,900 ft. Sept 10.]]></description>
+      <Style>
+        <LineStyle><color>ff4b568c</color><width>2</width></LineStyle>
+        <PolyStyle><color>554b568c</color><fill>1</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <extrude>1</extrude>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.70885000,40.28786621,140 -111.70825560,40.28784641,140 -111.70766572,40.28778717,140 -111.70708486,40.28768893,140 -111.70651744,40.28755245,140 -111.70596777,40.28737876,140 -111.70544004,40.28716918,140 -111.70493827,40.28692532,140 -111.70446627,40.28664902,140 -111.70402765,40.28634239,140 -111.70362573,40.28600776,140 -111.70326358,40.28564768,140 -111.70294394,40.28526490,140 -111.70266927,40.28486232,140 -111.70244163,40.28444301,140 -111.70226277,40.28401016,140 -111.70213405,40.28356707,140 -111.70205644,40.28311710,140 -111.70203054,40.28266369,140 -111.70205653,40.28221028,140 -111.70213423,40.28176032,140 -111.70226303,40.28131724,140 -111.70244197,40.28088441,140 -111.70266967,40.28046513,140 -111.70294440,40.28006258,140 -111.70326407,40.27967982,140 -111.70362625,40.27931978,140 -111.70402817,40.27898519,140 -111.70446679,40.27867860,140 -111.70493876,40.27840233,140 -111.70544050,40.27815849,140 -111.70596817,40.27794895,140 -111.70651777,40.27777528,140 -111.70708512,40.27763882,140 -111.70766590,40.27754059,140 -111.70825569,40.27748136,140 -111.70885000,40.27746157,140 -111.70944431,40.27748136,140 -111.71003410,40.27754059,140 -111.71061488,40.27763882,140 -111.71118223,40.27777528,140 -111.71173183,40.27794895,140 -111.71225950,40.27815849,140 -111.71276124,40.27840233,140 -111.71323321,40.27867860,140 -111.71367183,40.27898519,140 -111.71407375,40.27931978,140 -111.71443593,40.27967982,140 -111.71475560,40.28006258,140 -111.71503033,40.28046513,140 -111.71525803,40.28088441,140 -111.71543697,40.28131724,140 -111.71556577,40.28176032,140 -111.71564347,40.28221028,140 -111.71566946,40.28266369,140 -111.71564356,40.28311710,140 -111.71556595,40.28356707,140 -111.71543723,40.28401016,140 -111.71525837,40.28444301,140 -111.71503073,40.28486232,140 -111.71475606,40.28526490,140 -111.71443642,40.28564768,140 -111.71407427,40.28600776,140 -111.71367235,40.28634239,140 -111.71323373,40.28664902,140 -111.71276173,40.28692532,140 -111.71225996,40.28716918,140 -111.71173223,40.28737876,140 -111.71118256,40.28755245,140 -111.71061514,40.28768893,140 -111.71003428,40.28778717,140 -111.70944440,40.28784641,140 -111.70885000,40.28786621,140
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark></Folder><Folder><name>1,900 ft ground rings (no height)</name><visibility>1</visibility>
+    <Placemark>
+      <name>Loc #2 + #4 SAME Losee pin — 1,900 ft — ground ring</name>
+      <visibility>1</visibility>
+      <Style>
+        <LineStyle><color>ff22bdbc</color><width>3</width></LineStyle>
+        <PolyStyle><color>00000000</color><fill>0</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71303889,40.28361343,0 -111.71244453,40.28359364,0 -111.71185469,40.28353439,0 -111.71127386,40.28343616,0 -111.71070647,40.28329967,0 -111.71015684,40.28312598,0 -111.70962914,40.28291641,0 -111.70912740,40.28267254,0 -111.70865544,40.28239624,0 -111.70821684,40.28208961,0 -111.70781495,40.28175498,0 -111.70745282,40.28139491,0 -111.70713320,40.28101212,0 -111.70685854,40.28060954,0 -111.70663092,40.28019023,0 -111.70645208,40.27975738,0 -111.70632336,40.27931429,0 -111.70624576,40.27886432,0 -111.70621985,40.27841091,0 -111.70624585,40.27795750,0 -111.70632354,40.27750754,0 -111.70645234,40.27706446,0 -111.70663126,40.27663163,0 -111.70685895,40.27621235,0 -111.70713366,40.27580980,0 -111.70745331,40.27542705,0 -111.70781546,40.27506700,0 -111.70821737,40.27473241,0 -111.70865596,40.27442582,0 -111.70912790,40.27414955,0 -111.70962960,40.27390572,0 -111.71015724,40.27369617,0 -111.71070681,40.27352250,0 -111.71127412,40.27338604,0 -111.71185487,40.27328782,0 -111.71244462,40.27322858,0 -111.71303889,40.27320879,0 -111.71363316,40.27322858,0 -111.71422291,40.27328782,0 -111.71480365,40.27338604,0 -111.71537097,40.27352250,0 -111.71592054,40.27369617,0 -111.71644818,40.27390572,0 -111.71694988,40.27414955,0 -111.71742182,40.27442582,0 -111.71786041,40.27473241,0 -111.71826231,40.27506700,0 -111.71862447,40.27542705,0 -111.71894412,40.27580980,0 -111.71921883,40.27621235,0 -111.71944652,40.27663163,0 -111.71962544,40.27706446,0 -111.71975424,40.27750754,0 -111.71983193,40.27795750,0 -111.71985792,40.27841091,0 -111.71983202,40.27886432,0 -111.71975442,40.27931429,0 -111.71962570,40.27975738,0 -111.71944685,40.28019023,0 -111.71921923,40.28060954,0 -111.71894457,40.28101212,0 -111.71862496,40.28139491,0 -111.71826283,40.28175498,0 -111.71786094,40.28208961,0 -111.71742234,40.28239624,0 -111.71695037,40.28267254,0 -111.71644863,40.28291641,0 -111.71592094,40.28312598,0 -111.71537130,40.28329967,0 -111.71480392,40.28343616,0 -111.71422309,40.28353439,0 -111.71363325,40.28359364,0 -111.71303889,40.28361343,0
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Loc #1 — 746 W 800 S — 1,900 ft (9/10 11:40–12:55) — ground ring</name>
+      <visibility>0</visibility>
+      <Style>
+        <LineStyle><color>ffcfbe17</color><width>3</width></LineStyle>
+        <PolyStyle><color>00000000</color><fill>0</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.71303889,40.28803843,0 -111.71244449,40.28801864,0 -111.71185461,40.28795939,0 -111.71127375,40.28786116,0 -111.71070632,40.28772467,0 -111.71015665,40.28755098,0 -111.70962892,40.28734141,0 -111.70912715,40.28709754,0 -111.70865515,40.28682124,0 -111.70821653,40.28651461,0 -111.70781460,40.28617998,0 -111.70745245,40.28581991,0 -111.70713282,40.28543712,0 -111.70685814,40.28503454,0 -111.70663050,40.28461523,0 -111.70645164,40.28418238,0 -111.70632292,40.28373929,0 -111.70624531,40.28328932,0 -111.70621941,40.28283591,0 -111.70624540,40.28238250,0 -111.70632310,40.28193254,0 -111.70645191,40.28148946,0 -111.70663084,40.28105663,0 -111.70685854,40.28063735,0 -111.70713327,40.28023480,0 -111.70745294,40.27985205,0 -111.70781512,40.27949200,0 -111.70821705,40.27915741,0 -111.70865567,40.27885082,0 -111.70912764,40.27857455,0 -111.70962938,40.27833072,0 -111.71015705,40.27812117,0 -111.71070666,40.27794750,0 -111.71127401,40.27781104,0 -111.71185479,40.27771282,0 -111.71244458,40.27765358,0 -111.71303889,40.27763379,0 -111.71363320,40.27765358,0 -111.71422299,40.27771282,0 -111.71480377,40.27781104,0 -111.71537112,40.27794750,0 -111.71592073,40.27812117,0 -111.71644840,40.27833072,0 -111.71695014,40.27857455,0 -111.71742211,40.27885082,0 -111.71786073,40.27915741,0 -111.71826266,40.27949200,0 -111.71862483,40.27985205,0 -111.71894451,40.28023480,0 -111.71921924,40.28063735,0 -111.71944694,40.28105663,0 -111.71962587,40.28148946,0 -111.71975468,40.28193254,0 -111.71983237,40.28238250,0 -111.71985837,40.28283591,0 -111.71983247,40.28328932,0 -111.71975486,40.28373929,0 -111.71962613,40.28418238,0 -111.71944727,40.28461523,0 -111.71921964,40.28503454,0 -111.71894496,40.28543712,0 -111.71862533,40.28581991,0 -111.71826317,40.28617998,0 -111.71786125,40.28651461,0 -111.71742263,40.28682124,0 -111.71695063,40.28709754,0 -111.71644886,40.28734141,0 -111.71592113,40.28755098,0 -111.71537146,40.28772467,0 -111.71480403,40.28786116,0 -111.71422317,40.28795939,0 -111.71363329,40.28801864,0 -111.71303889,40.28803843,0
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>Loc #3 — 562 W 800 S — 1,900 ft (9/10 12:20–12:55) — ground ring</name>
+      <visibility>0</visibility>
+      <Style>
+        <LineStyle><color>ff4b568c</color><width>3</width></LineStyle>
+        <PolyStyle><color>00000000</color><fill>0</fill><outline>1</outline></PolyStyle>
+      </Style>
+      <Polygon>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs><LinearRing><coordinates>
+          -111.70885000,40.28786621,0 -111.70825560,40.28784641,0 -111.70766572,40.28778717,0 -111.70708486,40.28768893,0 -111.70651744,40.28755245,0 -111.70596777,40.28737876,0 -111.70544004,40.28716918,0 -111.70493827,40.28692532,0 -111.70446627,40.28664902,0 -111.70402765,40.28634239,0 -111.70362573,40.28600776,0 -111.70326358,40.28564768,0 -111.70294394,40.28526490,0 -111.70266927,40.28486232,0 -111.70244163,40.28444301,0 -111.70226277,40.28401016,0 -111.70213405,40.28356707,0 -111.70205644,40.28311710,0 -111.70203054,40.28266369,0 -111.70205653,40.28221028,0 -111.70213423,40.28176032,0 -111.70226303,40.28131724,0 -111.70244197,40.28088441,0 -111.70266967,40.28046513,0 -111.70294440,40.28006258,0 -111.70326407,40.27967982,0 -111.70362625,40.27931978,0 -111.70402817,40.27898519,0 -111.70446679,40.27867860,0 -111.70493876,40.27840233,0 -111.70544050,40.27815849,0 -111.70596817,40.27794895,0 -111.70651777,40.27777528,0 -111.70708512,40.27763882,0 -111.70766590,40.27754059,0 -111.70825569,40.27748136,0 -111.70885000,40.27746157,0 -111.70944431,40.27748136,0 -111.71003410,40.27754059,0 -111.71061488,40.27763882,0 -111.71118223,40.27777528,0 -111.71173183,40.27794895,0 -111.71225950,40.27815849,0 -111.71276124,40.27840233,0 -111.71323321,40.27867860,0 -111.71367183,40.27898519,0 -111.71407375,40.27931978,0 -111.71443593,40.27967982,0 -111.71475560,40.28006258,0 -111.71503033,40.28046513,0 -111.71525803,40.28088441,0 -111.71543697,40.28131724,0 -111.71556577,40.28176032,0 -111.71564347,40.28221028,0 -111.71566946,40.28266369,0 -111.71564356,40.28311710,0 -111.71556595,40.28356707,0 -111.71543723,40.28401016,0 -111.71525837,40.28444301,0 -111.71503073,40.28486232,0 -111.71475606,40.28526490,0 -111.71443642,40.28564768,0 -111.71407427,40.28600776,0 -111.71367235,40.28634239,0 -111.71323373,40.28664902,0 -111.71276173,40.28692532,0 -111.71225996,40.28716918,0 -111.71173223,40.28737876,0 -111.71118256,40.28755245,0 -111.71061514,40.28768893,0 -111.71003428,40.28778717,0 -111.70944440,40.28784641,0 -111.70885000,40.28786621,0
+        </coordinates></LinearRing></outerBoundaryIs>
+      </Polygon>
+    </Placemark></Folder><Folder><name>Pins</name>
+    <Placemark>
+      <name>LOSEE PIN — Loc #2 and Loc #4</name>
+      <visibility>1</visibility>
+      <description><![CDATA[40°16'42.28"N, 111°42'46.94"W  ·  40.278411, -111.713039<br/>Loc #2: 9/10 12:10–12:40  ·  Loc #4: 9/8 20:10–20:25<br/>Warrant 3212941 p.3]]></description>
+      <Style>
+        <IconStyle>
+          <scale>1.4</scale>
+          <Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-stars.png</href></Icon>
+          <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+        </IconStyle>
+        <LabelStyle><scale>0.9</scale></LabelStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-111.71303889,40.27841111,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3212261 Timpanogos Regional Hospital</name>
+      <visibility>1</visibility>
+      <description><![CDATA[750 W 800 N, Orem — Kirk body / effects. Return: photos. No named Rode.]]></description>
+      <Style>
+        <IconStyle>
+          <scale>1.2</scale>
+          <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+          <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+        </IconStyle>
+        <LabelStyle><scale>0.9</scale></LabelStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-111.71370000,40.31360000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3212321 Utah Valley Hospital</name>
+      <visibility>1</visibility>
+      <description><![CDATA[1034 N 500 W, Provo — hospital surveillance footage.]]></description>
+      <Style>
+        <IconStyle>
+          <scale>1.2</scale>
+          <Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-circle.png</href></Icon>
+          <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+        </IconStyle>
+        <LabelStyle><scale>0.9</scale></LabelStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-111.66580000,40.24783000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3213511 894 Cimarron Dr — parents / gun room</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Washington, UT. Hug / M&amp;P .45 / wooden box. Warrant 3213511 p.6.]]></description>
+      <Style>
+        <IconStyle>
+          <scale>1.2</scale>
+          <Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-circle.png</href></Icon>
+          <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+        </IconStyle>
+        <LabelStyle><scale>0.9</scale></LabelStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-113.50830000,37.13040000,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>3213481 3419 S River Rd #73 — St. George condo</name>
+      <visibility>1</visibility>
+      <description><![CDATA[Twiggs unit. Backpack / texts / test-shot casing. Warrant 3213481.]]></description>
+      <Style>
+        <IconStyle>
+          <scale>1.2</scale>
+          <Icon><href>http://maps.google.com/mapfiles/kml/paddle/purple-circle.png</href></Icon>
+          <hotSpot x="32" y="1" xunits="pixels" yunits="pixels"/>
+        </IconStyle>
+        <LabelStyle><scale>0.9</scale></LabelStyle>
+      </Style>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>-113.58400000,37.10450000,0</coordinates>
+      </Point>
+    </Placemark></Folder>
+<Folder>
+  <name>Saved views — fly these live</name>
+  <Placemark>
+    <name>VIEW 1 — tilt on Losee (box vs cylinder)</name>
+    <LookAt>
+      <longitude>-111.713039</longitude>
+      <latitude>40.278411</latitude>
+      <heading>25</heading>
+      <tilt>62</tilt>
+      <range>2100</range>
+      <altitudeMode>relativeToGround</altitudeMode>
+    </LookAt>
+  </Placemark>
+  <Placemark>
+    <name>VIEW 2 — overhead campus</name>
+    <LookAt>
+      <longitude>-111.7128</longitude>
+      <latitude>40.2796</latitude>
+      <heading>0</heading>
+      <tilt>12</tilt>
+      <range>2800</range>
+      <altitudeMode>relativeToGround</altitudeMode>
+    </LookAt>
+  </Placemark>
+  <Placemark>
+    <name>VIEW 3 — Orem to Provo hospitals</name>
+    <LookAt>
+      <longitude>-111.690</longitude>
+      <latitude>40.280</latitude>
+      <heading>0</heading>
+      <tilt>35</tilt>
+      <range>18000</range>
+      <altitudeMode>relativeToGround</altitudeMode>
+    </LookAt>
+  </Placemark>
+  <Placemark>
+    <name>VIEW 4 — St. George / Washington houses</name>
+    <LookAt>
+      <longitude>-113.546</longitude>
+      <latitude>37.117</latitude>
+      <heading>0</heading>
+      <tilt>40</tilt>
+      <range>12000</range>
+      <altitudeMode>relativeToGround</altitudeMode>
+    </LookAt>
+  </Placemark>
+</Folder>
+</Document></kml>
